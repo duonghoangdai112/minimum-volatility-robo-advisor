@@ -1,0 +1,8 @@
+{
+  "purchase_date": "2026-11-27",
+  "budgets_cad": {"A": 1000000, "B": 750000},
+  "fees": {
+    "cap_usd_per_stock": 2.15,
+    "usd_per_share": 0.001
+  }
+}

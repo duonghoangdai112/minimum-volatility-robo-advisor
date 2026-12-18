@@ -1,0 +1,5 @@
+jupyterlab
+ipython
+pandas>=2.1
+numpy>=1.24
+yfinance>=0.2.50
